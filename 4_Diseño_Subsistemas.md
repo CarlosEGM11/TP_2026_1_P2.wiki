@@ -15,3 +15,5 @@ El sistema se divide en 4 modelos y 4 subsistemas.
 ## Servicio
 
 > * Servicio: Asignación de Rutinas
+
+![Diagrama](https://github.com/user-attachments/assets/eba27ba0-af04-42dd-95a7-61a9feda5da1)
