@@ -9,8 +9,8 @@ El sistema se divide en 4 modelos y 4 subsistemas.
 ## Gestores
 
 > * Subsistema 1: Gestión de Usuarios
-> * Subsistema 1: Gestión de Entrenadores
-> * Subsistema 1: Gestión de Rutinas
+> * Subsistema 2: Gestión de Entrenadores
+> * Subsistema 3: Gestión de Rutinas
 
 ## Servicio
 
