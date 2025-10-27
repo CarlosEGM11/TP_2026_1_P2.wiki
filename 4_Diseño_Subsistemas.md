@@ -20,4 +20,5 @@ El sistema se divide en 4 modelos y 4 subsistemas.
 ![Secuencia](https://github.com/user-attachments/assets/eba27ba0-af04-42dd-95a7-61a9feda5da1)
 
 ## Diagrama de Clases
-![Clases](https://github.com/user-attachments/assets/6dbbca80-3199-4b66-9376-096aa786ecb5)
+![Clases](https://github.com/user-attachments/assets/774968b2-6dc6-4b51-a836-8cfec099306a)
+
